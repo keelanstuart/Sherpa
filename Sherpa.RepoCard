@@ -1,0 +1,21 @@
+{
+  "name": "Sherpa",
+  "tagline": "Delivers your data locally.",
+  "glyph": "\"",
+  "glyphFontFamily": "Webdings",
+  "glyphFontSize": 48,
+  "glyphWeight": "180",
+  "glyphColor": "foreground",
+  "glyphAsPath": true,
+  "screenshots": ["Screenie.png", "githubImage.png"],
+  "background": "#909090",
+  "foreground": "#E6EDF3",
+  "accent": "#B0B0B0",
+  "accent2": "#707070",
+  "holdSeconds": 4,
+  "transitionSeconds": 0.8,
+  "fit": "contain",
+  "animation": "slide",
+  "borderWidth": 6,
+  "output": "Sherpa.RepoCard.svg"
+}
